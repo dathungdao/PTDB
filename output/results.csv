@@ -1,0 +1,19 @@
+﻿Bộ dữ liệu,Mô hình,MSE,MAE/MAD,MAPE (%),Dự báo kỳ tiếp theo
+Số sinh viên nhập học Đại học Alabama,Trung bình số học,4129702.7325,1660.2359,9.3838,16194.1818
+Số sinh viên nhập học Đại học Alabama,MA(2),710977.9853,695.5,4.081,19106.5
+Số sinh viên nhập học Đại học Alabama,MA(3),1105022.2157,880.7255,5.1545,19180.3333
+Số sinh viên nhập học Đại học Alabama,MA(5),1917841.2612,1204.4706,7.0212,18932.2
+Số sinh viên nhập học Đại học Alabama,"WMA(0.5, 0.3, 0.2)",825466.1547,759.8882,4.4517,19104.7
+Số sinh viên nhập học Đại học Alabama,"WMA(0.7, 0.2, 0.1)",597992.7129,634.2,3.7196,19013.4
+Số người chết do tai nạn giao thông tại Bỉ,Trung bình số học,39198.0759,159.0504,13.266,1377.6129
+Số người chết do tai nạn giao thông tại Bỉ,MA(2),9917.8654,83.7692,6.6272,994.0
+Số người chết do tai nạn giao thông tại Bỉ,MA(3),11516.1453,89.4103,7.1602,1044.3333
+Số người chết do tai nạn giao thông tại Bỉ,MA(5),15105.7369,100.4077,8.043,1134.8
+Số người chết do tai nạn giao thông tại Bỉ,"WMA(0.5, 0.3, 0.2)",9740.0392,84.4231,6.7006,1016.0
+Số người chết do tai nạn giao thông tại Bỉ,"WMA(0.7, 0.2, 0.1)",8428.7712,80.6654,6.3266,988.6
+Chỉ số TAIFEX Đài Loan,Trung bình số học,126109.6489,278.2799,4.1434,6964.6713
+Chỉ số TAIFEX Đài Loan,MA(2),15272.085,91.0262,1.3378,6796.5
+Chỉ số TAIFEX Đài Loan,MA(3),20060.3611,105.8024,1.5577,6811.0
+Chỉ số TAIFEX Đài Loan,MA(5),30114.8034,131.6867,1.9399,6838.8
+Chỉ số TAIFEX Đài Loan,"WMA(0.5, 0.3, 0.2)",16590.1329,96.08,1.4143,6803.3
+Chỉ số TAIFEX Đài Loan,"WMA(0.7, 0.2, 0.1)",14247.1801,87.236,1.2841,6796.1
